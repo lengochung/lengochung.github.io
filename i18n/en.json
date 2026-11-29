@@ -274,7 +274,8 @@
     "typeNameInformation": "Type name information",
     "RFID": "RFID Card",
     "PAPER": "Paper Card",
-    "badgeInformation": "Badge information"
+    "badgeInformation": "Badge information",
+    "cardNumber": "Card number"
 
   },
   "status": {
